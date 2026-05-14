@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de produto v1.0</title>
+    <link rel="stylesheet" href="./estilo5.css">
+</head>
+<body>
+    <section id="sessao-login" class="container-flex">
+        <div class="card-login">
+            <h2>Área do Consultor</h2>
+            <form id="formulario-login">
+                <input type="text" id="usuario" placeholder="Usuário (admin)">
+                <input type="password" id="senha" placeholder="Senha (123)">
+                <button type="submit">Acessar Sistema</button>
+            </form>
+        </div>
+    </section>
+    <main id="painel-controle" class="oculto">
+        <header class="topo-dashboard">
+            <h1>Controle de Produto: Smartphone X1</h1>
+            <button id="btn-sair">Sair do Sistema</button>
+        </header>
+        <section class="conteudo-apresentacao container-flex">
+            <div class="galeria">
+                <img id="foto-produto" src="https://picsum.photos/id/1/500/350" alt="Produto">
+                <div class="nav-galeria">
+                    <button id="anterior"><</button>
+                    <button id="proximo">></button>
+                </div>
+            </div>
+            <div class="controles">
+                <h3>Ações Disponíveis</h3>
+                <button id="btn-info">Ver especificações</button>
+                <button id="btn-estoque">Checar Estoque</button>
+                <div id="status-sistema"></div>
+            </div>
+        </section>
+    </main>
+    <script src="./script5.js"></script>
+</body>
+</html>
